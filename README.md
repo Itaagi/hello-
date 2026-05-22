@@ -1,2 +1,2 @@
-# hello-
-my first git hub project
+# HI
+This is my first project
